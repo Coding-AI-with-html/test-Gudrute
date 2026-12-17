@@ -1340,7 +1340,7 @@ export default function Home() {
                 <div className="product-info">
                   <div>
                     <h3>{product.name}</h3>
-                    <p>{product.description}</p>
+                    <p className="product-description">{product.description}</p>
 
                     {product.contents.trim() && (
                       <div className="product-contents">
